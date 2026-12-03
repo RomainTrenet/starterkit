@@ -17,6 +17,8 @@
 /web/sites/*/files-private
 
 # Ignore paths that may contain temporary files
+/tmp
+/private
 /web/sites/*/translations
 /web/sites/*/tmp
 /web/sites/*/cache
@@ -63,3 +65,11 @@
 /drush
 /drupal.phar
 /drupal
+/.editorconfig
+/.gitattributes
+
+# IDE
+.idea/
+.vscode/
+*.swp
+.DS_Store
